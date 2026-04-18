@@ -6,10 +6,6 @@
 	"includeExamples": false,
 	"tailwind": true,
 	"addOnOptions": {},
-	"envVarValues": {
-		"CONVEX_DEPLOYMENT": "dev/hanzlah-javed",
-		"VITE_CONVEX_URL": "https://tangible-manatee-46.convex.cloud"
-	},
 	"git": true,
 	"routerOnly": false,
 	"version": 1,

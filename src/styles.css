@@ -8,7 +8,7 @@
 @theme inline {
   --font-heading: var(--font-sans);
 
-  --font-sans: "Raleway Variable", sans-serif;
+  --font-sans: 'Raleway Variable', sans-serif;
 
   --color-sidebar-ring: var(--sidebar-ring);
 

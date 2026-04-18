@@ -1,6 +1,6 @@
 import { QueryClient } from "@tanstack/react-query"
 
-export function getContext() {
+export function getQueryClient() {
   const queryClient = new QueryClient()
-  return { queryClient }
+  return queryClient
 }

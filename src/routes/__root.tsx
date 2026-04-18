@@ -31,7 +31,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
       <head>
         <HeadContent />
       </head>
-      <body className="wrap-anywhere font-sans antialiased selection:bg-[rgba(79,184,178,0.24)]">
+      <body className="font-sans antialiased selection:bg-primary/10 selection:text-primary">
         <ConvexProvider>
           <TooltipProvider>
             {children}

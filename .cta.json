@@ -1,25 +1,25 @@
 {
-  "projectName": "email",
-  "mode": "file-router",
-  "typescript": true,
-  "packageManager": "bun",
-  "includeExamples": false,
-  "tailwind": true,
-  "addOnOptions": {},
-  "envVarValues": {
-    "CONVEX_DEPLOYMENT": "dev/hanzlah-javed",
-    "VITE_CONVEX_URL": "https://tangible-manatee-46.convex.cloud"
-  },
-  "git": true,
-  "routerOnly": false,
-  "version": 1,
-  "framework": "react",
-  "chosenAddOns": [
-    "biome",
-    "convex",
-    "form",
-    "shadcn",
-    "t3env",
-    "tanstack-query"
-  ]
+	"projectName": "email",
+	"mode": "file-router",
+	"typescript": true,
+	"packageManager": "bun",
+	"includeExamples": false,
+	"tailwind": true,
+	"addOnOptions": {},
+	"envVarValues": {
+		"CONVEX_DEPLOYMENT": "dev/hanzlah-javed",
+		"VITE_CONVEX_URL": "https://tangible-manatee-46.convex.cloud"
+	},
+	"git": true,
+	"routerOnly": false,
+	"version": 1,
+	"framework": "react",
+	"chosenAddOns": [
+		"biome",
+		"convex",
+		"form",
+		"shadcn",
+		"t3env",
+		"tanstack-query"
+	]
 }
